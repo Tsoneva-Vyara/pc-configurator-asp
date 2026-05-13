@@ -1,0 +1,911 @@
+{
+  "cpu": [
+    {
+      "id": 101,
+      "name": "Intel Core i9-13900K",
+      "socket": "lga1700",
+      "tdp": 253,
+      "price": 530,
+      "brand": "Intel"
+    },
+    {
+      "id": 102,
+      "name": "Intel Core i7-13700K",
+      "socket": "lga1700",
+      "tdp": 253,
+      "price": 380,
+      "brand": "Intel"
+    },
+    {
+      "id": 103,
+      "name": "Intel Core i5-13600K",
+      "socket": "lga1700",
+      "tdp": 181,
+      "price": 200,
+      "brand": "Intel"
+    },
+    {
+      "id": 104,
+      "name": "Intel Core i5-12400F",
+      "socket": "lga1700",
+      "tdp": 65,
+      "price": 120,
+      "brand": "Intel"
+    },
+    {
+      "id": 105,
+      "name": "Intel Core i3-12100F",
+      "socket": "lga1700",
+      "tdp": 58,
+      "price": 80,
+      "brand": "Intel"
+    },
+    {
+      "id": 106,
+      "name": "AMD Ryzen 9 7950X",
+      "socket": "am5",
+      "tdp": 170,
+      "price": 1000,
+      "brand": "AMD"
+    },
+    {
+      "id": 107,
+      "name": "AMD Ryzen 7 7800X3D",
+      "socket": "am5",
+      "tdp": 120,
+      "price": 350,
+      "brand": "AMD"
+    },
+    {
+      "id": 108,
+      "name": "AMD Ryzen 5 7600X",
+      "socket": "am5",
+      "tdp": 105,
+      "price": 170,
+      "brand": "AMD"
+    },
+    {
+      "id": 109,
+      "name": "AMD Ryzen 7 5800X3D",
+      "socket": "am4",
+      "tdp": 105,
+      "price": 320,
+      "brand": "AMD"
+    },
+    {
+      "id": 110,
+      "name": "AMD Ryzen 5 5600",
+      "socket": "am4",
+      "tdp": 65,
+      "price": 110,
+      "brand": "AMD"
+    }
+  ],
+  "motherboard": [
+    {
+      "id": 201,
+      "name": "ASUS ROG Maximus Z790",
+      "socket": "lga1700",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 630,
+      "brand": "ASUS",
+      "ssd_slot": "M.2 (PCIe 5.0)"
+    },
+    {
+      "id": 202,
+      "name": "MSI MPG Z690 Edge",
+      "socket": "lga1700",
+      "ram_type": "ddr4",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 500,
+      "brand": "MSI",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 203,
+      "name": "Gigabyte B760 Gaming X",
+      "socket": "lga1700",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 140,
+      "brand": "Gigabyte",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 204,
+      "name": "ASRock B660M Pro RS",
+      "socket": "lga1700",
+      "ram_type": "ddr4",
+      "size": "matx",
+      "ram_slots": 4,
+      "price": 130,
+      "brand": "ASRock",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 205,
+      "name": "ASUS Prime H610M",
+      "socket": "lga1700",
+      "ram_type": "ddr4",
+      "size": "matx",
+      "ram_slots": 2,
+      "price": 90,
+      "brand": "ASUS",
+      "ssd_slot": "M.2 (PCIe 3.0)"
+    },
+    {
+      "id": 206,
+      "name": "ASUS TUF Gaming X670E",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 520,
+      "brand": "ASUS",
+      "ssd_slot": "M.2 (PCIe 5.0)"
+    },
+    {
+      "id": 207,
+      "name": "MSI MAG B650 Tomahawk",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 170,
+      "brand": "MSI",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 208,
+      "name": "Gigabyte B650M Aorus",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "matx",
+      "ram_slots": 4,
+      "price": 150,
+      "brand": "Gigabyte",
+      "ssd_slot": "M.2 (PCIe 5.0)"
+    },
+    {
+      "id": 209,
+      "name": "MSI MPG B550 Gaming Plus",
+      "socket": "am4",
+      "ram_type": "ddr4",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 110,
+      "brand": "MSI",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 210,
+      "name": "ASRock B450M Steel Legend",
+      "socket": "am4",
+      "ram_type": "ddr4",
+      "size": "matx",
+      "ram_slots": 4,
+      "price": 95,
+      "brand": "ASRock",
+      "ssd_slot": "M.2 (PCIe 3.0)"
+    },
+    {
+      "id": 211,
+      "name": "Gigabyte Z790 AORUS ELITE",
+      "socket": "lga1700",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 300,
+      "brand": "Gigabyte",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 212,
+      "name": "MSI PRO B760-P",
+      "socket": "lga1700",
+      "ram_type": "ddr4",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 110,
+      "brand": "MSI",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 213,
+      "name": "ASRock Z690 Phantom Gaming",
+      "socket": "lga1700",
+      "ram_type": "ddr5",
+      "size": "itx",
+      "ram_slots": 2,
+      "price": 200,
+      "brand": "ASRock",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 214,
+      "name": "ASUS ROG Strix B550-F",
+      "socket": "am4",
+      "ram_type": "ddr4",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 130,
+      "brand": "ASUS",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 215,
+      "name": "Gigabyte H610M S2H",
+      "socket": "lga1700",
+      "ram_type": "ddr4",
+      "size": "matx",
+      "ram_slots": 2,
+      "price": 70,
+      "brand": "Gigabyte",
+      "ssd_slot": "M.2 (PCIe 3.0)"
+    },
+    {
+      "id": 216,
+      "name": "Gigabyte X670 AORUS ELITE",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 280,
+      "brand": "Gigabyte",
+      "ssd_slot": "M.2 (PCIe 5.0)"
+    },
+    {
+      "id": 217,
+      "name": "ASRock B650M-HDV/M.2",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "matx",
+      "ram_slots": 2,
+      "price": 100,
+      "brand": "ASRock",
+      "ssd_slot": "M.2 (PCIe 5.0)"
+    },
+    {
+      "id": 218,
+      "name": "ASUS Prime Z790-A WIFI",
+      "socket": "lga1700",
+      "ram_type": "ddr5",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 300,
+      "brand": "ASUS",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 219,
+      "name": "MSI MEG X570S Ace",
+      "socket": "am4",
+      "ram_type": "ddr4",
+      "size": "atx",
+      "ram_slots": 4,
+      "price": 450,
+      "brand": "MSI",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    },
+    {
+      "id": 220,
+      "name": "ASRock A620M Pro RS",
+      "socket": "am5",
+      "ram_type": "ddr5",
+      "size": "matx",
+      "ram_slots": 4,
+      "price": 110,
+      "brand": "ASRock",
+      "ssd_slot": "M.2 (PCIe 4.0)"
+    }
+  ],
+  "ram": [
+    {
+      "id": 301,
+      "name": "G.Skill Trident Z5 32GB (2x16)",
+      "type": "ddr5",
+      "price": 350,
+      "brand": "G.Skill",
+      "sticks": 2
+    },
+    {
+      "id": 302,
+      "name": "Corsair Vengeance 32GB (2x16)",
+      "type": "ddr5",
+      "price": 400,
+      "brand": "Corsair",
+      "sticks": 2
+    },
+    {
+      "id": 303,
+      "name": "Kingston Fury Beast 16GB (2x8)",
+      "type": "ddr5",
+      "price": 130,
+      "brand": "Kingston",
+      "sticks": 2
+    },
+    {
+      "id": 304,
+      "name": "TeamGroup Elite 8GB (1x8)",
+      "type": "ddr5",
+      "price": 100,
+      "brand": "TeamGroup",
+      "sticks": 1
+    },
+    {
+      "id": 305,
+      "name": "Crucial Pro 64GB (2x32)",
+      "type": "ddr5",
+      "price": 400,
+      "brand": "Crucial",
+      "sticks": 2
+    },
+    {
+      "id": 306,
+      "name": "G.Skill Ripjaws V 32GB (2x16)",
+      "type": "ddr4",
+      "price": 330,
+      "brand": "G.Skill",
+      "sticks": 2
+    },
+    {
+      "id": 307,
+      "name": "Corsair Vengeance LPX 16GB (2x8)",
+      "type": "ddr4",
+      "price": 130,
+      "brand": "Corsair",
+      "sticks": 2
+    },
+    {
+      "id": 308,
+      "name": "Kingston Fury 16GB (2x8)",
+      "type": "ddr4",
+      "price": 130,
+      "brand": "Kingston",
+      "sticks": 2
+    },
+    {
+      "id": 309,
+      "name": "Patriot Viper 8GB (1x8)",
+      "type": "ddr4",
+      "price": 80,
+      "brand": "Patriot",
+      "sticks": 1
+    },
+    {
+      "id": 310,
+      "name": "TeamGroup T-Force Vulcan 64GB",
+      "type": "ddr4",
+      "price": 400,
+      "brand": "TeamGroup",
+      "sticks": 2
+    },
+    {
+      "id": 311,
+      "name": "Corsair Dominator Platinum 32GB",
+      "type": "ddr5",
+      "price": 500,
+      "brand": "Corsair",
+      "sticks": 2
+    },
+    {
+      "id": 312,
+      "name": "TeamGroup T-Create Expert 32GB",
+      "type": "ddr5",
+      "price": 570,
+      "brand": "TeamGroup",
+      "sticks": 2
+    },
+    {
+      "id": 313,
+      "name": "ADATA XPG Lancer 16GB (2x8)",
+      "type": "ddr5",
+      "price": 240,
+      "brand": "ADATA",
+      "sticks": 2
+    },
+    {
+      "id": 314,
+      "name": "Crucial Ballistix 16GB (2x8)",
+      "type": "ddr4",
+      "price": 140,
+      "brand": "Crucial",
+      "sticks": 2
+    },
+    {
+      "id": 315,
+      "name": "G.Skill Trident Z Neo 32GB (2x16)",
+      "type": "ddr4",
+      "price": 350,
+      "brand": "G.Skill",
+      "sticks": 2
+    },
+    {
+      "id": 316,
+      "name": "Kingston Fury Renegade 64GB",
+      "type": "ddr5",
+      "price": 1500,
+      "brand": "Kingston",
+      "sticks": 2
+    },
+    {
+      "id": 317,
+      "name": "Patriot Viper Steel 16GB (2x8)",
+      "type": "ddr4",
+      "price": 170,
+      "brand": "Patriot",
+      "sticks": 2
+    },
+    {
+      "id": 318,
+      "name": "Corsair Vengeance RGB 32GB",
+      "type": "ddr5",
+      "price": 520,
+      "brand": "Corsair",
+      "sticks": 2
+    },
+    {
+      "id": 319,
+      "name": "Silicon Power Gaming 16GB",
+      "type": "ddr4",
+      "price": 310,
+      "brand": "Silicon",
+      "sticks": 2
+    },
+    {
+      "id": 320,
+      "name": "G.Skill Flare X5 32GB (2x16)",
+      "type": "ddr5",
+      "price": 400,
+      "brand": "G.Skill",
+      "sticks": 2
+    }
+  ],
+  "gpu": [
+    {
+      "id": 401,
+      "name": "NVIDIA RTX 4090",
+      "tdp": 450,
+      "price": 3300,
+      "brand": "NVIDIA"
+    },
+    {
+      "id": 402,
+      "name": "NVIDIA RTX 4080",
+      "tdp": 320,
+      "price": 2000,
+      "brand": "NVIDIA"
+    },
+    {
+      "id": 403,
+      "name": "NVIDIA RTX 4070 Ti",
+      "tdp": 285,
+      "price": 1300,
+      "brand": "NVIDIA"
+    },
+    {
+      "id": 404,
+      "name": "NVIDIA RTX 4060",
+      "tdp": 115,
+      "price": 300,
+      "brand": "NVIDIA"
+    },
+    {
+      "id": 405,
+      "name": "NVIDIA RTX 3060",
+      "tdp": 170,
+      "price": 280,
+      "brand": "NVIDIA"
+    },
+    {
+      "id": 406,
+      "name": "AMD Radeon RX 7900 XTX",
+      "tdp": 355,
+      "price": 950,
+      "brand": "AMD"
+    },
+    {
+      "id": 407,
+      "name": "AMD Radeon RX 7800 XT",
+      "tdp": 263,
+      "price": 850,
+      "brand": "AMD"
+    },
+    {
+      "id": 408,
+      "name": "AMD Radeon RX 6700 XT",
+      "tdp": 230,
+      "price": 1800,
+      "brand": "AMD"
+    },
+    {
+      "id": 409,
+      "name": "AMD Radeon RX 6600",
+      "tdp": 132,
+      "price": 410,
+      "brand": "AMD"
+    },
+    {
+      "id": 410,
+      "name": "Intel Arc A770",
+      "tdp": 225,
+      "price": 290,
+      "brand": "Intel"
+    }
+  ],
+  "psu": [
+    {
+      "id": 501,
+      "name": "Corsair AX1600i",
+      "watts": 1600,
+      "price": 500,
+      "brand": "Corsair"
+    },
+    {
+      "id": 502,
+      "name": "Seasonic Prime TX-1000",
+      "watts": 1000,
+      "price": 330,
+      "brand": "Seasonic"
+    },
+    {
+      "id": 503,
+      "name": "Corsair RM850x",
+      "watts": 850,
+      "price": 160,
+      "brand": "Corsair"
+    },
+    {
+      "id": 504,
+      "name": "MSI MPG A850G",
+      "watts": 850,
+      "price": 120,
+      "brand": "MSI"
+    },
+    {
+      "id": 505,
+      "name": "EVGA SuperNOVA 750 GT",
+      "watts": 750,
+      "price": 110,
+      "brand": "EVGA"
+    },
+    {
+      "id": 506,
+      "name": "Thermaltake Smart 700W",
+      "watts": 700,
+      "price": 70,
+      "brand": "Thermaltake"
+    },
+    {
+      "id": 507,
+      "name": "Be Quiet! Pure Power 600W",
+      "watts": 600,
+      "price": 85,
+      "brand": "Be"
+    },
+    {
+      "id": 508,
+      "name": "EVGA 500 W1",
+      "watts": 500,
+      "price": 50,
+      "brand": "EVGA"
+    },
+    {
+      "id": 509,
+      "name": "Corsair CV450",
+      "watts": 450,
+      "price": 85,
+      "brand": "Corsair"
+    },
+    {
+      "id": 510,
+      "name": "Cooler Master Elite 400W",
+      "watts": 400,
+      "price": 55,
+      "brand": "Cooler"
+    },
+    {
+      "id": 511,
+      "name": "EVGA SuperNOVA 1000 G5",
+      "watts": 1000,
+      "price": 310,
+      "brand": "EVGA"
+    },
+    {
+      "id": 512,
+      "name": "Corsair RM1000x",
+      "watts": 1000,
+      "price": 160,
+      "brand": "Corsair"
+    },
+    {
+      "id": 513,
+      "name": "Seasonic Focus GX-850",
+      "watts": 850,
+      "price": 125,
+      "brand": "Seasonic"
+    },
+    {
+      "id": 514,
+      "name": "Cooler Master MWE Gold 850",
+      "watts": 850,
+      "price": 120,
+      "brand": "Cooler"
+    },
+    {
+      "id": 515,
+      "name": "Thermaltake Toughpower GF1 750W",
+      "watts": 750,
+      "price": 165,
+      "brand": "Thermaltake"
+    },
+    {
+      "id": 516,
+      "name": "ASUS ROG Thor 1200W",
+      "watts": 1200,
+      "price": 500,
+      "brand": "ASUS"
+    },
+    {
+      "id": 517,
+      "name": "MSI MAG A650BN",
+      "watts": 650,
+      "price": 65,
+      "brand": "MSI"
+    },
+    {
+      "id": 518,
+      "name": "Corsair CX650M",
+      "watts": 650,
+      "price": 85,
+      "brand": "Corsair"
+    },
+    {
+      "id": 519,
+      "name": "EVGA 600 BR",
+      "watts": 600,
+      "price": 75,
+      "brand": "EVGA"
+    },
+    {
+      "id": 520,
+      "name": "Be Quiet! Dark Power 13 1000W",
+      "watts": 1000,
+      "price": 190,
+      "brand": "Be"
+    }
+  ],
+  "case": [
+    {
+      "id": 601,
+      "name": "Corsair 4000D Airflow",
+      "form_factor": "atx",
+      "price": 140,
+      "brand": "Corsair"
+    },
+    {
+      "id": 602,
+      "name": "NZXT H5 Flow",
+      "form_factor": "atx",
+      "price": 65,
+      "brand": "NZXT"
+    },
+    {
+      "id": 603,
+      "name": "Lian Li Lancool 216",
+      "form_factor": "atx",
+      "price": 100,
+      "brand": "Lian"
+    },
+    {
+      "id": 604,
+      "name": "Fractal Design North",
+      "form_factor": "atx",
+      "price": 140,
+      "brand": "Fractal"
+    },
+    {
+      "id": 605,
+      "name": "Hyte Y60",
+      "form_factor": "atx",
+      "price": 150,
+      "brand": "Hyte"
+    },
+    {
+      "id": 606,
+      "name": "Phanteks Eclipse G360A",
+      "form_factor": "atx",
+      "price": 100,
+      "brand": "Phanteks"
+    },
+    {
+      "id": 607,
+      "name": "Cooler Master MasterBox Q300L",
+      "form_factor": "matx",
+      "price": 65,
+      "brand": "Cooler"
+    },
+    {
+      "id": 608,
+      "name": "ASUS Prime AP201",
+      "form_factor": "matx",
+      "price": 60,
+      "brand": "ASUS"
+    },
+    {
+      "id": 609,
+      "name": "Fractal Design Pop Mini Air",
+      "form_factor": "matx",
+      "price": 90,
+      "brand": "Fractal"
+    },
+    {
+      "id": 610,
+      "name": "Thermaltake Versa H18",
+      "form_factor": "matx",
+      "price": 70,
+      "brand": "Thermaltake"
+    },
+    {
+      "id": 611,
+      "name": "Lian Li O11 Dynamic Mini",
+      "form_factor": "atx",
+      "price": 100,
+      "brand": "Lian"
+    },
+    {
+      "id": 612,
+      "name": "Cooler Master NR200",
+      "form_factor": "itx",
+      "price": 110,
+      "brand": "Cooler"
+    },
+    {
+      "id": 613,
+      "name": "SSUPD Meshlicious",
+      "form_factor": "itx",
+      "price": 200,
+      "brand": "SSUPD"
+    },
+    {
+      "id": 614,
+      "name": "Fractal Design Terra",
+      "form_factor": "itx",
+      "price": 180,
+      "brand": "Fractal"
+    },
+    {
+      "id": 615,
+      "name": "NZXT H1 V2",
+      "form_factor": "itx",
+      "price": 250,
+      "brand": "NZXT"
+    }
+  ],
+  "ssd": [
+    {
+      "id": 701,
+      "name": "Samsung 990 Pro 1TB",
+      "brand": "Samsung",
+      "capacity": "1TB",
+      "interface": "PCIe 4.0",
+      "price": 130
+    },
+    {
+      "id": 702,
+      "name": "Samsung 990 Pro 2TB",
+      "brand": "Samsung",
+      "capacity": "2TB",
+      "interface": "PCIe 4.0",
+      "price": 200
+    },
+    {
+      "id": 703,
+      "name": "Samsung 990 Pro 4TB",
+      "brand": "Samsung",
+      "capacity": "4TB",
+      "interface": "PCIe 4.0",
+      "price": 370
+    },
+    {
+      "id": 704,
+      "name": "WD_BLACK SN850X 1TB",
+      "brand": "WD_BLACK",
+      "capacity": "1TB",
+      "interface": "PCIe 4.0",
+      "price": 125
+    },
+    {
+      "id": 705,
+      "name": "WD_BLACK SN850X 2TB",
+      "brand": "WD_BLACK",
+      "capacity": "2TB",
+      "interface": "PCIe 4.0",
+      "price": 210
+    },
+    {
+      "id": 706,
+      "name": "Crucial P3 4TB",
+      "brand": "Crucial",
+      "capacity": "4TB",
+      "interface": "PCIe 3.0",
+      "price": 300
+    },
+    {
+      "id": 707,
+      "name": "Sabrent Rocket 4 Plus 8TB",
+      "brand": "Sabrent",
+      "capacity": "8TB",
+      "interface": "PCIe 4.0",
+      "price": 1200
+    },
+    {
+      "id": 708,
+      "name": "Kingston KC3000 2TB",
+      "brand": "Kingston",
+      "capacity": "2TB",
+      "interface": "PCIe 4.0",
+      "price": 230
+    },
+    {
+      "id": 709,
+      "name": "TeamGroup MP33 500GB",
+      "brand": "TeamGroup",
+      "capacity": "500GB",
+      "interface": "PCIe 3.0",
+      "price": 150
+    },
+    {
+      "id": 710,
+      "name": "Crucial T700 1TB",
+      "brand": "Crucial",
+      "capacity": "1TB",
+      "interface": "PCIe 5.0",
+      "price": 130
+    },
+    {
+      "id": 711,
+      "name": "Corsair MP700 Pro 2TB",
+      "brand": "Corsair",
+      "capacity": "2TB",
+      "interface": "PCIe 5.0",
+      "price": 300
+    },
+    {
+      "id": 712,
+      "name": "Seagate FireCuda 540 1TB",
+      "brand": "Seagate",
+      "capacity": "1TB",
+      "interface": "PCIe 5.0",
+      "price": 175
+    },
+    {
+      "id": 713,
+      "name": "Gigabyte Aorus Gen5 12000 2TB",
+      "brand": "Gigabyte",
+      "capacity": "2TB",
+      "interface": "PCIe 5.0",
+      "price": 300
+    },
+    {
+      "id": 714,
+      "name": "MSI Spatium M570 Pro 4TB",
+      "brand": "MSI",
+      "capacity": "4TB",
+      "interface": "PCIe 5.0",
+      "price": 600
+    },
+    {
+      "id": 715,
+      "name": "Crucial T700 4TB",
+      "brand": "Crucial",
+      "capacity": "4TB",
+      "interface": "PCIe 5.0",
+      "price": 650
+    }
+  ]
+}
